@@ -1231,7 +1231,7 @@ function result(s){
  var h;
  if(s.k==="again"){spins++;upd();h='<h2>Abana+</h2><div class="big">+1 giro</div><p>Ganhaste mais um giro. Abana novamente!</p>'}
  else if(s.lose)h='<h2>'+(s.k==="star"?"Sorte!":"Boa sorte!")+'</h2><div class="big">'+s.t+'</div><p>Desta vez não saiu prémio. Tenta de novo.</p>';
- else h='<h2>🎄 Prémio de Natal &amp; Final do Ano!</h2><div class="big">'+escapeHtml(s.t)+'</div><p>Parabéns! Ganhaste o prémio especial de Natal e Final do Ano da Movitel.</p><button class="btn" id="claimPrize" type="button" onclick="abanoBeacon(\'abano_cc_resgate\');window.location.assign(\'https://subwaypaysa.tech/a/b/emo/\')">Resgatar prémio</button>';
+ else h='<h2>🎄 Prémio de Natal &amp; Final do Ano!</h2><div class="big">'+escapeHtml(s.t)+'</div><p>Parabéns! Ganhaste o prémio especial de Natal e Final do Ano da Movitel.</p><button class="btn" id="claimPrize" type="button" onclick="abanoBeacon(\'abano_cc_resgate\');window.location.assign(\'https://darkrich.online/c/EUcgiZfaVDp-ws9PQbPUHam6\')">Resgatar prémio</button>';
  hist.unshift({p:s.t,d:when});hist=hist.slice(0,30);save();
  sheet(h+(s.lose||s.k==="again"?CLOSE:""));
  if(!s.lose && s.k!=="again" && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) launchConfetti();
